@@ -1,0 +1,32 @@
+{
+    "company_profile": {
+        "name": "Your Company Name",
+        "address": "Your Address",
+        "phone": "Your Phone",
+        "email": "your.email@example.com",
+        "gstin": "YOUR_GSTIN",
+        "qr_path": ""
+    },
+    "app_settings": {
+        "backup_path": ""
+    },
+    "entities": [],
+    "inventory_items": [],
+    "inventory_log": [],
+    "invoices": [],
+    "invoice_items": [],
+    "payments": [],
+    "estimates": [],
+    "estimate_items": [],
+    "voice_commands": [],
+    "_counters": {
+        "entities": 0,
+        "inventory_items": 0,
+        "inventory_log": 0,
+        "invoices": 0,
+        "invoice_items": 0,
+        "payments": 0,
+        "estimates": 0,
+        "estimate_items": 0
+    }
+}
